@@ -22,9 +22,9 @@ stdenv.mkDerivation {
   pname = "slgro";
   version = "1.4";
   src = fetchgit {
-    url = "https://git.ouppyawa.xyz/0uppy/slgro";
-    rev = "a4adaa665622ae858a9696d684db4b7c1379f9c8";
-    hash = "sha256-9jHNOPGzhqFJcxE/bhsfGIFhKSCQFgJT9x0m19Ff1qY=";
+    url = "https://srcdump.net/soggy/slgro.git";
+    rev = "8a9a955";
+    hash = "sha256-uWmtZ24OjWHDBlcicmKi8DxBLrqz9yUahinpX+lMxXs=";
   };
 
   nativeBuildInputs = [
