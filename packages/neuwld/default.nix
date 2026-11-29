@@ -22,8 +22,8 @@ stdenv.mkDerivation {
 
   src = fetchgit {
     url = "https://srcdump.net/shrub/neuwld.git";
-    rev = "554f827";
-    hash = "sha256-KAK4/TpNekaonN0yxi4/5mRdZL1uxYdGmwl41FRH5wU=";
+    rev = "712fa71";
+    hash = "sha256-f2g7zGd81Ld8zNClNCIt901gvq78hBxpCRvFOJmCRts=";
   };
 
   strictDeps = true;
