@@ -37,8 +37,8 @@ stdenv.mkDerivation {
 
   src = fetchgit {
     url = "https://srcdump.net/shrub/neuswc.git";
-    rev = "050726e";
-    hash = "sha256-z4FY1vVJ0eEKLRO3TvEp3KVDTFHGi3wE7tVqC8NgS+0=";
+    rev = "0a80f1f8a1a0792c61eb74f42933ff09b95e7215";
+    hash = "sha256-oiFeggDxg4eKqvPnWiD2SghB4uPSb6J77XtMFMcGaqw=";
   };
 
   strictDeps = true;
