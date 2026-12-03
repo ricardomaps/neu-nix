@@ -1,21 +1,20 @@
 {
   stdenv,
   fetchgit,
+  fetchzip,
   lib,
   re2c,
   makeWrapper,
   qbe,
-  musl,
-  pkgsMusl,
+  binutils,
 }:
-
 stdenv.mkDerivation {
   pname = "kav";
   version = "0.0";
   src = fetchgit {
     url = "https://srcdump.net/shrub/kav.git";
-    rev = "01a100a";
-    hash = "sha256-oDRZ9GuutVbdrfXYXq83UKlobYcvCfIgmnmNp6ouB7U=";
+    rev = "7f61b53";
+    hash = "sha256-7upTKuLot6+lkO68YyOkcoT1/bGHbCoKb1MmcP1Ogz0=";
   };
 
   __structuredAttrs = true;
@@ -33,8 +32,13 @@ stdenv.mkDerivation {
   postInstall = ''
     wrapProgram $out/bin/kav \
       --set-default KAVPATH $out/lib/kav \
-      --prefix PATH : ${lib.makeBinPath [ qbe pkgsMusl.stdenv.cc ]} \
-      --prefix LIBRARY_PATH : ${musl}/lib
+      --prefix PATH : ${lib.makeBinPath [ (qbe.overrideAttrs {
+      version = "1.3";
+      src = fetchzip {
+        url = "https://c9x.me/compile/release/qbe-1.3.tar.xz";
+        hash = "sha256-IzHO5GT81G7xwoDVhkvQlDwdQGm1ijpJ+dl+IH1P/1s=";
+      };
+      }) binutils ]}
   '';
 
   meta = {
