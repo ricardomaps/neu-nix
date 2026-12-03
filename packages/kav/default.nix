@@ -14,8 +14,8 @@ stdenv.mkDerivation {
   version = "0.0";
   src = fetchgit {
     url = "https://srcdump.net/shrub/kav.git";
-    rev = "770f648";
-    hash = "sha256-cwgzRpO+S8klelggYW+/9p/efmrsCCL0fA5AcbD5vgs=";
+    rev = "01a100a";
+    hash = "sha256-oDRZ9GuutVbdrfXYXq83UKlobYcvCfIgmnmNp6ouB7U=";
   };
 
   __structuredAttrs = true;
