@@ -13,8 +13,8 @@ stdenv.mkDerivation {
   src = fetchFromCodeberg {
     owner = "sewn";
     repo = "wawa";
-    rev = "5446559073c42a8b7676d364e4e1638427e1492d";
-    hash = "sha256-z0tvAP+VVFccsRpyynw4w/QYxqfFgnJwIpLZVzo9wP0=";
+    rev = "6840ee8756d26ef05756a6ae90789c4b71dd143d";
+    hash = "sha256-6Crc6w8qJ/JeFeIIcCVCIwSaf54llFYFWuQFH/EhkkU=";
   };
 
   strictDeps = true;
