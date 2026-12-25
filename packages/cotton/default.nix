@@ -8,8 +8,8 @@ stdenv.mkDerivation {
   version = "0.1.2";
   src = fetchgit {
     url = "https://srcdump.net/soggy/cotton.git";
-    rev = "d05beb1";
-    hash = "sha256-PSZNiXDf/j00xdErUeb3MSQyGg1XwZTSBlIBCbPISe0=";
+    rev = "d0f6afd";
+    hash = "sha256-tUMvod+5pAguuXBeP20yIq15EgDn6khimp4ny+2UYfw=";
   };
 
   makeFlags = [
