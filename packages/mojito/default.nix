@@ -19,8 +19,8 @@ stdenv.mkDerivation {
   src = fetchFromSourcehut {
     owner = "~dlm";
     repo = "mojito";
-    rev = "5e6a307ec812ce6d7ecd66916cf4658afb19420e";
-    hash = "sha256-wEggHpGKpR9oJvRVbyYeqjO683XaOL47czHGqPSoXKo=";
+    rev = "ca8b8012942f436f761f00b6b2ff0b51cc6acfd6";
+    hash = "sha256-Jkiiub7NlBdVtfNtDhYR24pw8NJ1xPN+FH1IuqEb6uA=";
   };
 
   strictDeps = true;
